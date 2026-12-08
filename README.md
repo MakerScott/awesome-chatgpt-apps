@@ -291,6 +291,7 @@ This list is maintained weekly. To contribute, see [CONTRIBUTING.md](CONTRIBUTIN
 - [Cafe24](https://www.cafe24.com) - Search, explore, and shop. *Use case: Korean ecommerce platform with storefront tooling.*
 - [Carryo](https://carryo.io) - Publish AI-created HTML as live shareable links. *Use case: Sharing ChatGPT-built presentations, reports, and pages as password-protected, editable websites.*
 - [Dazzly](https://chatgpt.com/apps/dazzly) - Build websites by chatting. *Use case: Conversational website creation and iteration without manual coding.*
+- [deed.page](https://chatgpt.com/plugins/plugin_asdk_app_6aff4caf33848191bacf3cc8ab5d660e) - Publish a website straight from ChatGPT to a permanent link. *Use case: Publishing a page built in a ChatGPT chat to a permanent public URL, with no setup; connecting is optional and only keeps ownership.*
 - [Garchi CMS](https://chatgpt.com/apps/garchi-cms) - MCP-based content management. *Use case: Managing CMS content via natural language through an MCP server.*
 - [Grapes Studio](https://chatgpt.com/apps/grapes-studio) - Website and email creation. *Use case: Building landing pages and marketing emails inside chat.*
 - [Hercules](https://chatgpt.com/apps/hercules/asdk_app_6a10e1e330788191b7a6af850f2cc827) - Build apps and websites. *Use case: Generate a working app or website from a plain-language description.*
